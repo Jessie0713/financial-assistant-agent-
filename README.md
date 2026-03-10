@@ -43,4 +43,4 @@ python main.py
 4. My name is Hsiang Chieh.
 5. What is my name?
 6. What is the price of GOOG?
-7. Check AAPL price and JPY_TWD rate.
+
